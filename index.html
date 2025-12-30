@@ -1,0 +1,49 @@
+حتماً! در ادامه یک فایل ساده HTML برای *نمایشگاه مبلمان قلب آسیا* به زبان دری و انگلیسی می‌فرستم:
+
+✅ محتوای فایل: `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>نمایشگاه مبلمان قلب آسیا</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+      direction: rtl;
+    }
+    .lang-toggle {
+      margin-bottom: 20px;
+    }
+    h1 {
+      color: #444;
+    }
+    .en { display: none; direction: ltr; }
+  </style>
+</head>
+<body>
+
+  <div class="lang-toggle">
+    <button onclick="switchLang('fa')">دری</button>
+    <button onclick="switchLang('en')">English</button>
+  </div>
+
+  <div id="faContent">
+    <h1>نمایشگاه مبلمان قلب آسیا</h1>
+    <p>زیبایی، راحتی و کیفیت در یکجا</p>
+    <p><strong>آدرس:</strong> سرک عمومی کابل-مزار، مقابل شفاخانه صحت مولاعلی</p>
+    <p><strong>تماس:</strong> 0786560068 | 0794600060 (واتساپ)</p>
+  </div>
+
+  <div id="enContent" class="en">
+    <h1>Qelb Asia Furniture</h1>
+    <p>Beauty, comfort, and quality – all in one place.</p>
+    <p><strong>Address:</strong> Kabul-Mazar Main Road, Opposite Mola Ali Hospital</p>
+    <p><strong>Contact:</strong> 0786560068 | 0794600060 (WhatsApp)</p>
+  </div>
+
+  <script>
+[  ]     function switchLang(lang) {
